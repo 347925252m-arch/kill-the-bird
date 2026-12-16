@@ -1,4 +1,4 @@
-# Kill the Bird · 看剧学英语
+# Kill the Bird · 看剧学英语 这是一个辅助学习英语的项目
 
 **中文** · [English](README.en.md)
 
